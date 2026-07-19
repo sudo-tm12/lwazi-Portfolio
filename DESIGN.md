@@ -1,4 +1,4 @@
-# DESIGN.md — Lwazi Vaseline Portfolio Website
+# DESIGN.md — Lwazi Portfolio Website
 
 > Visual design system and UI specification for the portfolio site.
 > Content comes from **KNOWLEDGE_BASE.md**; requirements come from **PRD.md**;
@@ -113,7 +113,7 @@ white on dark hero. Never justify text.
 
 ### 5.1 Header / Navigation
 - Sticky top bar, `--color-surface`, subtle bottom border, slight shadow on scroll.
-- Left: logo/monogram "LV" + name "Lwazi Vaseline".
+- Left: logo/monogram "LV" + name "Lwazi".
 - Right (desktop): anchor links — About · Services · Certifications · Testimonials ·
   Contact — plus a primary "Get Help" button (accent/primary).
 - Mobile: hamburger → full-screen or slide-down menu. Trap focus when open;
@@ -248,7 +248,7 @@ white on dark hero. Never justify text.
 ---
 
 ## 12. SEO & Meta (design-adjacent)
-- `<title>`: "Lwazi Vaseline — IT Support & Cybersecurity Specialist"
+- `<title>`: "Lwazi — IT Support & Cybersecurity Specialist"
 - Meta description from the short bio.
 - Open Graph + Twitter card tags with an OG image (1200×630) using brand colors.
 - `LocalBusiness` / `ProfessionalService` JSON-LD structured data (name, services,

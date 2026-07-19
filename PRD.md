@@ -1,4 +1,4 @@
-# PRD.md — Lwazi Vaseline Portfolio Website
+# PRD.md — Lwazi Portfolio Website
 
 **Product Requirements Document**
 Version 1.0 · Last updated 2026-07-19
@@ -10,7 +10,7 @@ Version 1.0 · Last updated 2026-07-19
 
 ## 1. Overview
 
-A single-page marketing/portfolio website for **Lwazi Vaseline**, an independent
+A single-page marketing/portfolio website for **Lwazi**, an independent
 CompTIA-certified IT Support Specialist & Cybersecurity Technician. The site
 presents who he is, proves his credentials, lists the services he offers, and makes
 it effortless for prospective clients to contact and hire him.

@@ -4,7 +4,7 @@ Guidance for Claude Code (and any developer) working in this repository.
 
 ## Project
 
-Personal portfolio website for **Lwazi Vaseline**, a CompTIA-certified IT Support
+Personal portfolio website for **Lwazi**, a CompTIA-certified IT Support
 Specialist & Cybersecurity Technician. The site advertises his services, showcases
 his certifications, and lets prospective clients contact him. Goals: land freelance
 gigs, support a job hunt, and build his online presence.

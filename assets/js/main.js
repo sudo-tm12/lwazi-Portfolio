@@ -1,5 +1,5 @@
 /* =========================================================================
-   Lwazi Vaseline — portfolio interactions (cinematic edition)
+   Lwazi — portfolio interactions (cinematic edition)
    Progressive enhancement: fully usable with JS disabled.
    All motion respects prefers-reduced-motion.
    ========================================================================= */

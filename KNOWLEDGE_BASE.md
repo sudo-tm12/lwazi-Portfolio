@@ -1,6 +1,6 @@
-# Knowledge Base — Lwazi Vaseline IT Services Portfolio
+# Knowledge Base — Lwazi IT Services Portfolio
 
-> **Purpose of this file:** This is the single source of truth for Lwazi Vaseline's
+> **Purpose of this file:** This is the single source of truth for Lwazi's
 > professional portfolio and online presence. Every piece of content — the website,
 > LinkedIn profile, business cards, service listings, social media bios — should be
 > drawn from and stay consistent with this document.
@@ -16,15 +16,15 @@
 
 | Field | Value |
 |---|---|
-| Full name | **Lwazi Vaseline** |
+| Full name | **Lwazi** |
 | Professional title | IT Support Specialist & Cybersecurity Technician |
 | Tagline (one line) | "Reliable IT support and security for people and small businesses — remote & on-site." |
 | Location / base | Austin, Texas, USA *(SAMPLE)* |
 | Service area | Remote (worldwide) + On-site (Greater Austin, ~30 mi radius) *(SAMPLE)* |
-| Email | lwazi.vaseline@gmail.com *(SAMPLE)* |
+| Email | lwazi@gmail.com *(SAMPLE)* |
 | Phone | (512) 555-0147 *(SAMPLE)* |
-| LinkedIn | linkedin.com/in/lwazi-vaseline *(SAMPLE)* |
-| Website | lwazivaseline.com *(SAMPLE)* |
+| LinkedIn | linkedin.com/in/lwazi *(SAMPLE)* |
+| Website | lwazi.com *(SAMPLE)* |
 | Availability | Mon–Fri 9am–6pm CT + evenings & weekends by appointment *(SAMPLE)* |
 | Languages | English *(SAMPLE)* |
 
@@ -37,13 +37,13 @@
 
 **Short version (elevator pitch, ~30 words):**
 
-> Hi, I'm Lwazi Vaseline — a CompTIA-certified IT Support Specialist. I help people
+> Hi, I'm Lwazi — a CompTIA-certified IT Support Specialist. I help people
 > and small businesses fix computer problems, secure their systems, and keep their
 > technology running smoothly, whether remotely or on-site.
 
 **Long version (~110 words):**
 
-> I'm Lwazi Vaseline, a CompTIA-certified IT professional specializing in technical
+> I'm Lwazi, a CompTIA-certified IT professional specializing in technical
 > support, troubleshooting, and system security. Holding A+, Tech+, Network+, and
 > Security+ certifications, I bring a well-rounded, hands-on skill set spanning
 > hardware, software, networking, and cybersecurity. I work with home users and
@@ -55,7 +55,7 @@
 
 **Third-person variant (LinkedIn "About"):**
 
-> Lwazi Vaseline is a CompTIA-certified IT Support Specialist (A+, Tech+, Network+,
+> Lwazi is a CompTIA-certified IT Support Specialist (A+, Tech+, Network+,
 > Security+) who helps individuals and small businesses solve technology problems
 > and stay secure. With a hands-on background in troubleshooting, networking, and
 > cybersecurity, Lwazi delivers fast, reliable support both remotely and on-site
@@ -287,11 +287,11 @@ practical.
 
 ## 9. Online Presence Checklist
 
-- [ ] **Personal website / portfolio** — lwazivaseline.com *(SAMPLE)* (structure in §11)
+- [ ] **Personal website / portfolio** — lwazi.com *(SAMPLE)* (structure in §11)
 - [ ] **LinkedIn profile** — headline, about, certs, services (use §1, §2, §5)
 - [ ] **Google Business Profile** — critical for local discovery & reviews
 - [ ] **Freelance platform profiles** — Upwork / Fiverr
-- [ ] **Professional email** — lwazi.vaseline@gmail.com *(SAMPLE)* (ideally name@domain)
+- [ ] **Professional email** — lwazi@gmail.com *(SAMPLE)* (ideally name@domain)
 - [ ] **Business cards** — name, title, key certs, contact, QR to site
 - [ ] **Social media** — optional: Facebook business page
 - [ ] **Credly badges** — link verifiable CompTIA badges everywhere
@@ -303,7 +303,7 @@ practical.
 
 | Element | Value |
 |---|---|
-| Business/brand name | **Lwazi Vaseline IT** *(SAMPLE — or just "Lwazi Vaseline")* |
+| Business/brand name | **Lwazi IT** *(SAMPLE — or just "Lwazi")* |
 | Logo | Monogram "LV" mark, to be designed *(SAMPLE)* |
 | Primary color | Deep tech blue `#1E3A8A` *(SAMPLE)* |
 | Secondary / accent | Cyan `#06B6D4` *(SAMPLE)* |
@@ -337,11 +337,11 @@ practical.
 
 | Method | Detail | Notes |
 |---|---|---|
-| Email | lwazi.vaseline@gmail.com *(SAMPLE)* | Primary |
+| Email | lwazi@gmail.com *(SAMPLE)* | Primary |
 | Phone / SMS | (512) 555-0147 *(SAMPLE)* | Call & text |
 | WhatsApp | +1 512 555 0147 *(SAMPLE)* | For business |
 | Contact form | On website | Recommended |
-| Booking link | calendly.com/lwazi-vaseline *(SAMPLE)* | For scheduling |
+| Booking link | calendly.com/lwazi *(SAMPLE)* | For scheduling |
 | Response time | Within 24 hours *(SAMPLE)* | Sets expectations |
 
 ---

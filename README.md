@@ -1,6 +1,6 @@
-# Lwazi Vaseline — IT Support & Cybersecurity Portfolio
+# Lwazi — IT Support & Cybersecurity Portfolio
 
-A fast, accessible, cinematic single-page portfolio website for **Lwazi Vaseline**,
+A fast, accessible, cinematic single-page portfolio website for **Lwazi**,
 a CompTIA-certified IT Support Specialist & Cybersecurity Technician (A+, Tech+,
 Network+, Security+). Built to land freelance clients, support a job hunt, and
 establish an online presence.

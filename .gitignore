@@ -1,0 +1,19 @@
+# Local tooling / editor config (machine-specific)
+.claude/
+.vscode/
+
+# Node (only present transiently for Playwright verification)
+node_modules/
+package.json
+package-lock.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary verification artifacts
+.shot-*.png
+.slots-*.png
+.nolabels-*.png
+*.tmp
